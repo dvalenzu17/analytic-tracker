@@ -1,0 +1,24 @@
+{
+  "name": "@statjot/tracker",
+  "version": "1.0.0",
+  "description": "Privacy-first analytics snippet. No cookies. No fingerprinting. 1 script tag.",
+  "main": "track.js",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --minify --outfile=track.js --platform=browser --target=es2017"
+  },
+  "keywords": [
+    "analytics",
+    "privacy",
+    "tracking",
+    "gdpr",
+    "no-cookies",
+    "pageview",
+    "indie-hacker"
+  ],
+  "author": "Daniel <daniel@statjot.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "typescript": "^5.0.0"
+  }
+}
